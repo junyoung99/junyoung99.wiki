@@ -1,6 +1,6 @@
 Welcome to the TT wiki!
-# MP Team B produce the app that recommend clothes according to the daily temperature. #
-Our App Trailer Viedo https://www.youtube.com/watch?v=aFMYY7IcWwM
+# Our graduation team developed a motion recognition coach and chatbot coach to make it easy and comfortable to exercise at home. #
+Our App Proposal Viedo https://www.youtube.com/watch?v=aFMYY7IcWwM
 
 
 ***
