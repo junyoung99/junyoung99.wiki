@@ -6,7 +6,7 @@ Our App Proposal Viedo https://www.youtube.com/watch?v=RuEQKPVWc68
 ***
 
 # Object #
-![](https://cafe.naver.com/common/storyphoto/viewer.html?src=https%3A%2F%2Fcafeptthumb-phinf.pstatic.net%2FMjAyMDExMTVfNjMg%2FMDAxNjA1NDQ5NTI2NDcz.LLEC8Xvk1Wf7xaS1NGhYbNKc6njMtqzykYzOcnNtBfwg.SivMzKIXL673pmmyeewa9n5qNlC7BlVmSaZMn5MRWV8g.PNG%2F%25EC%25BA%25A1%25EC%25B2%25981.PNG%3Ftype%3Dw1600)
+![](https://search.naver.com/search.naver?where=image&sm=tab_jum&query=%EC%82%AC%EC%A7%84#)
 
 ***
 
