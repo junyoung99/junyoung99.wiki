@@ -1,4 +1,4 @@
-Welcome to the TT wiki!
+Welcome to the TT Wiki!
 # Our graduation team developed a motion recognition coach and chatbot coach to make it easy and comfortable to exercise at home. #
 Our App Proposal Viedo https://www.youtube.com/watch?v=RuEQKPVWc68
 
@@ -33,7 +33,7 @@ ex) shirts , jeans, jacket, coat
 # Function With ScreenShot #
 ### **1.Main Image**
 <br></br>
-![](https://postfiles.pstatic.net/MjAyMDA2MzBfMjIw/MDAxNTkzNTE2MDE5MDA1.h_y_ZgA0ebpsu4p1zFd_c0IFlzejQJ7ecrmVB_oBd_Yg.sjQZl-9WRmgDUJBiYvryPhvG_gGkRWRgvw6ufGkmT7Mg.PNG.tlsehdwo7/그림1.png?type=w966)
+![](https://cafe.naver.com/common/storyphoto/viewer.html?src=https%3A%2F%2Fcafeptthumb-phinf.pstatic.net%2FMjAyMDExMTVfNjMg%2FMDAxNjA1NDQ5NTI2NDcz.LLEC8Xvk1Wf7xaS1NGhYbNKc6njMtqzykYzOcnNtBfwg.SivMzKIXL673pmmyeewa9n5qNlC7BlVmSaZMn5MRWV8g.PNG%2F%25EC%25BA%25A1%25EC%25B2%25981.PNG%3Ftype%3Dw1600)
 
 ### **2.Select Image File**
 <br></br>
