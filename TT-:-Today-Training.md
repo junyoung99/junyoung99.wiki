@@ -1,4 +1,4 @@
-Welcome to the junyoung99 wiki!
+Welcome to the TT wiki!
 # MP Team B produce the app that recommend clothes according to the daily temperature. #
 Our App Trailer Viedo https://www.youtube.com/watch?v=aFMYY7IcWwM
 
