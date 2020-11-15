@@ -1,6 +1,6 @@
 Welcome to the TT wiki!
 # Our graduation team developed a motion recognition coach and chatbot coach to make it easy and comfortable to exercise at home. #
-Our App Proposal Viedo https://www.youtube.com/watch?v=aFMYY7IcWwM
+Our App Proposal Viedo https://www.youtube.com/watch?v=RuEQKPVWc68
 
 
 ***
