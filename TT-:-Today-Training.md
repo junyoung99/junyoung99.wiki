@@ -10,6 +10,11 @@ Our App Proposal Viedo https://www.youtube.com/watch?v=RuEQKPVWc68
 
 ***
 
+# Background #
+![](https://t1.daumcdn.net/cafeattach/1YuLa/a384db60d2fc3ebd6e33ffe44ce149dc38491108)
+
+***
+
 # How to Use an Application #
 ##
 1. User take picture their real clothes
