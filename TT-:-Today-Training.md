@@ -6,7 +6,7 @@ Our App Proposal Viedo https://www.youtube.com/watch?v=RuEQKPVWc68
 ***
 
 # Object #
-![](https://search.naver.com/search.naver?where=image&sm=tab_jum&query=%EC%82%AC%EC%A7%84#)
+![](https://cafe.naver.com/naclme/2)
 
 ***
 
