@@ -6,7 +6,7 @@ Our App Proposal Viedo https://www.youtube.com/watch?v=RuEQKPVWc68
 ***
 
 # Object #
-![](https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20131121_145%2Fjungpark0809_1384999216755CGMAV_JPEG%2FIMG_7860.jpg-1.jpg-2.jpg&type=sc960_832)
+![](https://cafethumb.pstatic.net/MjAyMDExMTVfNSAg/MDAxNjA1NDUwNDU5NzUz.95IHR-wggwseeY8n5ij1s8MZT_ZNHGkMAZJR3dloQ6Qg.dSUO7gP1g4Js2UjhBF3qHlIIMjSKvLRXFAjZJJu_GMQg.PNG/image.png?type=f200_200)
 
 ***
 
